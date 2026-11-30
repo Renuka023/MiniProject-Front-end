@@ -1,5 +1,5 @@
 
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, signal } from '@angular/core';
 import { FormBuilder, FormGroup, ReactiveFormsModule } from '@angular/forms';
 import { Router, RouterLink } from '@angular/router';
 import { Hotelservice } from '../hotelform/hotelservice';
@@ -23,6 +23,7 @@ export class Login implements OnInit {
 
   loginForm: FormGroup = new FormGroup({});
 
+hotels = signal<any[]>([]);
   ngOnInit(): void {
     this.loginForm = this.fb.group({
       email: [''],
@@ -43,7 +44,7 @@ export class Login implements OnInit {
   this.hotelser.loginHotel(credential).subscribe({
 
     next: (response: any) => {
-
+    this.hotels.set(response);
       const token = response?.token;
 
       if (token) {

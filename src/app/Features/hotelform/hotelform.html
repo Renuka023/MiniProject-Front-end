@@ -1,0 +1,65 @@
+<div class="reservation-page">
+  <div class="reservation-container">
+
+    <div class="hotel-icon">♛</div>
+
+    <p class="brand-name">THE GRAND COLLECTION</p>
+
+    <h1>Book Your <span>Stay</span></h1>
+
+    <p class="description">
+      Reserve your perfect room and enjoy a comfortable,
+      relaxing and unforgettable experience.
+    </p>
+
+    <div class="divider">✦</div>
+
+    <form [formGroup]="hotelForm" (ngSubmit)="onSubmit()">
+
+      <div class="form-group">
+        <label>GUEST NAME</label>
+        <input
+          type="text"
+          formControlName="name"
+          placeholder="Enter guest name">
+      </div>
+
+      <div class="form-group">
+        <label>ROOM NUMBER</label>
+        <input
+          type="text"
+          formControlName="roomno"
+          placeholder="Enter room number">
+      </div>
+
+     <div class="form-group">
+  <label>✦ CHECK-IN DATE & TIME</label>
+  <input
+    type="datetime-local"
+    formControlName="checkInTime">
+  <small>Your arrival date and time</small>
+</div>
+
+<div class="form-group">
+  <label>✦ CHECK-OUT DATE & TIME</label>
+  <input
+    type="datetime-local"
+    formControlName="checkOutTime">
+  <small>Your departure date and time</small>
+</div>
+
+      <button type="submit" class="reservation-btn">
+        CONFIRM RESERVATION <span>→</span>
+      </button>
+
+<button type="button" class="reservation-btn" (click)="cancelReservation()">
+  CANCEL RESERVATION <span>→</span>
+</button>
+    </form>
+
+    <div class="footer">
+      YOUR COMFORT. OUR PRIORITY.
+    </div>
+
+  </div>
+</div>

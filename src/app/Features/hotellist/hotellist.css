@@ -1,0 +1,162 @@
+
+.hotel-list-page {
+  min-height: 100vh;
+  padding: 50px 25px;
+  background:
+    linear-gradient(rgba(15, 12, 8, 0.85), rgba(15, 12, 8, 0.92)),
+    url('https://images.unsplash.com/photo-1611892440504-42a792e24d32');
+  background-size: cover;
+  background-position: center;
+  font-family: Georgia, serif;
+}
+
+.hotel-list-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px;
+  background: rgba(20, 18, 15, 0.97);
+  border: 1px solid #b99a5b;
+  border-radius: 8px;
+  color: white;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.5);
+}
+
+.hotel-icon {
+  text-align: center;
+  color: #d4b46f;
+  font-size: 38px;
+}
+
+.brand-name {
+  text-align: center;
+  color: #d4b46f;
+  letter-spacing: 4px;
+  font-size: 12px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 32px;
+  font-weight: normal;
+}
+
+h1 span {
+  color: #d4b46f;
+}
+
+.description {
+  text-align: center;
+  color: #c5c0b6;
+  line-height: 1.7;
+}
+
+.divider {
+  text-align: center;
+  color: #d4b46f;
+  margin: 25px 0;
+}
+
+.table-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.table-heading h2 {
+  color: #d4b46f;
+  font-size: 20px;
+  font-weight: normal;
+}
+
+.add-btn {
+  background: #b99a5b;
+  color: #17130d;
+  padding: 12px 18px;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.add-btn:hover {
+  background: #dfc58c;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 850px;
+}
+
+thead {
+  background: #393023;
+}
+
+th {
+  color: #d4b46f;
+  font-size: 11px;
+  letter-spacing: 1px;
+  padding: 17px 12px;
+  text-align: left;
+}
+
+td {
+  color: #e6dfd2;
+  padding: 16px 12px;
+  border-bottom: 1px solid #51452f;
+  font-size: 13px;
+}
+
+tbody tr:hover {
+  background: #29251f;
+}
+
+.edit-btn,
+.delete-btn {
+  padding: 7px 12px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  margin: 3px;
+}
+
+.edit-btn {
+  background: #b99a5b;
+  color: #17130d;
+}
+
+.delete-btn {
+  background: #783e35;
+  color: white;
+}
+
+.empty-message {
+  text-align: center;
+  padding: 30px;
+  color: #c5c0b6;
+}
+
+.footer {
+  text-align: center;
+  color: #9d927e;
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-top: 35px;
+}
+
+@media (max-width: 600px) {
+  .hotel-list-container {
+    padding: 20px 12px;
+  }
+
+  .table-heading {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

@@ -1,1 +1,16 @@
-/* You can add global styles to this file, and also import other style files */
+@import 'ngx-toastr/toastr';
+
+.toast-success {
+  background-color: #171717 !important;
+  border: 1px solid #d4af37 !important;
+  color: #d4af37 !important;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.4) !important;
+}
+
+.toast-title {
+  color: #d4af37 !important;
+}
+
+.toast-message {
+  color: #ffffff !important;
+}

@@ -1,0 +1,133 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.reservation-page {
+  height: 100vh;
+  width: 100%;
+  background: #080808;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+.reservation-container {
+  width: 450px;
+  padding: 25px 35px;
+  background: #151515;
+  border: 1px solid #a88948;
+  border-radius: 12px;
+  text-align: center;
+  color: white;
+}
+
+.hotel-icon {
+  font-size: 35px;
+  color: #d4af65;
+  margin-bottom: 5px;
+}
+
+.brand-name {
+  color: #d4af65;
+  letter-spacing: 4px;
+  font-size: 11px;
+  margin-bottom: 15px;
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+h1 span {
+  color: #d4af65;
+}
+
+.description {
+  color: #aaa;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.divider {
+  color: #d4af65;
+  margin: 15px 0;
+}
+
+.form-group {
+  text-align: left;
+  margin-bottom: 13px;
+}
+
+.form-group label {
+  display: block;
+  color: #d4af65;
+  font-size: 11px;
+  letter-spacing: 1px;
+  margin-bottom: 7px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 11px;
+  background: #222;
+  border: 1px solid #444;
+  border-radius: 5px;
+  color: white;
+  outline: none;
+  font-size: 13px;
+}
+
+.form-group input:focus {
+  border-color: #d4af65;
+}
+
+.form-group input::placeholder {
+  color: #888;
+}
+
+.form-group input::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+  cursor: pointer;
+}
+
+.form-group small {
+  display: block;
+  color: #888;
+  font-size: 10px;
+  margin-top: 5px;
+}
+
+.reservation-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  background: #b99753;
+  color: #111;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 12px;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.reservation-btn span {
+  margin-left: 8px;
+}
+
+.reservation-btn:hover {
+  background: #e0c17e;
+}
+
+.footer {
+  color: #a88948;
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-top: 18px;
+}

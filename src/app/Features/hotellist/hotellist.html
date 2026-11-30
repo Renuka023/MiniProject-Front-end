@@ -1,0 +1,71 @@
+
+<div class="hotel-list-page">
+
+  <div class="hotel-list-container">
+
+    <div class="hotel-icon">♛</div>
+
+    <p class="brand-name">THE GRAND COLLECTION</p>
+
+    <h1>Our <span>Reservations</span></h1>
+
+    <p class="description">
+      Manage your guest reservations and discover every detail
+      of their luxury stay.
+    </p>
+
+    <div class="divider">✦</div>
+
+    <div class="table-heading">
+      <h2>Guest Booking Details</h2>
+      <a routerLink="/hotelform" class="add-btn">+ New Reservation</a>
+    </div>
+
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>GUEST NAME</th>
+            <th>ROOM NO</th>
+            <th>CHECK-IN</th>
+            <th>CHECK-OUT</th>
+            <th>ACTION</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          @for (hotel of hotels(); track hotel.id) {
+            <tr>
+              <td>{{ hotel.id }}</td>
+              <td>{{ hotel.name }}</td>
+              <td>{{ hotel.roomno }}</td>
+              <td>{{ hotel.checkInTime | date:'dd MMM yyyy, hh:mm a' }}</td>
+              <td>{{ hotel.checkOutTime | date:'dd MMM yyyy, hh:mm a' }}</td>
+              <td>
+                <button class="edit-btn" (click)="onEdit(hotel.id)">
+                  Edit
+                </button>
+                <button class="delete-btn" (click)="onDelete(hotel.id)">
+                  Delete
+                </button>
+              </td>
+            </tr>
+          } @empty {
+            <tr>
+              <td colspan="6" class="empty-message">
+                No reservations available.
+              </td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+
+    <div class="footer">
+      YOUR COMFORT. OUR PRIORITY.
+    </div>
+
+  </div>
+</div>
+
